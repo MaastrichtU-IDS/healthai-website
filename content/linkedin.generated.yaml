@@ -2,10 +2,62 @@
 source:
   name: Department of Advanced Computing Sciences, Maastricht University
   url: https://www.linkedin.com/company/27209119/
-  fetched: '2026-11-22'
+  fetched: '2026-11-29'
   note: Posts from the DACS page that name someone on this site. Repeats of the same announcement
     are collapsed.
 social:
+- date: 25 Nov 2026
+  url: https://www.linkedin.com/feed/update/urn:li:share:7531319115735691265/
+  text: '💡Article Highlight: “Analysis of the Effect of Anatomical Variability on Atrial Fibrillation
+    Dynamics Through a Novel Framework for Personalised Atrial Model Generation”, co-authored
+    by our colleague Dr. Pietro Bonizzi, Associate Professor at DACS:
+
+    🔗 https://lnkd.in/evtQbyNR
+
+
+    ⚡🫀 Patients with atrial fibrillation can experience persistent irregular heart rhythms
+    even with minimal cardiac scarring, raising questions about how individual differences
+    in heart anatomy contribute to the condition.
+
+
+    Researchers assessed this relationship by developing personalized computational models
+    from MRI scans of 10 patients, incorporating detailed atrial geometry and varying levels
+    of fibrosis. Simulations revealed that anatomical variations did not significantly affect
+    arrhythmia initiation but influenced the formation and number of reentries – circulating
+    electrical waves that can sustain abnormal rhythms. Fibrosis played a limited role in
+    modifying these dynamics within the cohort studied.
+
+
+    Identifying the anatomical features that favor sustained abnormal electrical activity
+    could help clinicians anticipate which patients are more susceptible to recurrent atrial
+    fibrillation following treatment.
+
+
+    Read the full article:
+
+    🔗 https://lnkd.in/evtQbyNR
+
+
+    Full author list:
+
+    Victor Gonçalves Marques, Ali Gharaviri, Simone Pezzuto, Eduard Guasch, Lluís Mont, Stef
+    Zeemering, and Uli Schotten.
+
+
+    #AtrialFibrillation #AF #AFmanagement #CardiovascularModels #MedicalPhysics #Electrophysiology
+    #CardiovascularPhysiology #MRI #Fibrosis #RenewalProcess
+
+
+    Annals of Biomedical Engineering, Maastricht University - Faculty of Science and Engineering,
+    Cardiovascular Research Institute Maastricht (CARIM), Maastricht University | Faculty
+    of Health, Medicine and Life Sciences, Vrije Universiteit Brussel, UZ Brussel, Università
+    di Trento, Hartstichting, Hospital Clínic de Barcelona, Institut d’Investigacions Biomèdiques
+    August Pi i Sunyer (IDIBAPS)'
+  people:
+  - Pietro Bonizzi
+  likes: 17
+  comments: 0
+  image: assets/linkedin/67926bbc89179305.jpg
 - date: 28 Oct 2026
   url: https://www.linkedin.com/feed/update/urn:li:share:7521193910258376704/
   text: "✨ DACS colleagues in the news: Dr. Rachel Cavill, Assistant Professor of Applied\
@@ -910,7 +962,6 @@ social:
   likes: 19
   comments: 0
   image: assets/linkedin/61d0e7868923fbad.jpg
-  reposts: 2
 - date: 29 Sep 2025
   url: https://www.linkedin.com/feed/update/urn:li:share:7378347385414008832/
   text: "***PLEASE APPLY BY OCTOBER 5TH***\n\nThe Department of Advanced Computing Sciences\
